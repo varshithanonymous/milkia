@@ -165,6 +165,19 @@ export default function Page() {
               Get Started
             </button>
           </div>
+          <div className="rounded-xl p-8 shadow-xl transition hover:scale-105" style={{background: '#1e293b', borderTop: '3px solid #6366f1'}}>
+            <h3 className="text-2xl font-bold mb-2">Milk</h3>
+            <div className="text-4xl font-bold mb-4" style={{color: '#6366f1'}}>
+              8
+            </div>
+            <p className="opacity-80 mb-6">Fresh milk directly from farm</p>
+            <ul className="space-y-2 mb-6">
+              <li className="flex items-center gap-2"><span>✓</span><span>Feature 1</span></li><li className="flex items-center gap-2"><span>✓</span><span>Feature 2</span></li><li className="flex items-center gap-2"><span>✓</span><span>Feature 3</span></li>
+            </ul>
+            <button className="w-full rounded-lg px-6 py-3 font-bold shadow-md hover:opacity-90 transition" style={{background: '#6366f1'}}>
+              Get Started
+            </button>
+          </div>
           </div>
         </section>
         
